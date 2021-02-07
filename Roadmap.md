@@ -1,8 +1,8 @@
-# Mailbadger Roadmap 2020
+# Mailbadger Roadmap 2021
 
 The purpose of this document is to lay out a plan for our initial MVP of Mailbadger. Here we will establish different topics that we want to work on. Keep in mind that this is a living document, as we execute the plans, we may drop or add certain topics and features.
 
-The MVP version of the product will contain all of the fundamentals needed for a viable e-mail marketing tool, and we aim to publish it in early **January 2021**.
+The MVP version of the product will contain all of the fundamentals needed for a viable e-mail marketing tool, and we aim to publish it in early **May 2021**.
 
 ## Basics
 
@@ -10,7 +10,10 @@ The MVP version of the product will contain all of the fundamentals needed for a
 * Add service limits on a per user basis depending on the tier.
 * Per campaign analytics and global analytics.
 * Ability to schedule campaigns.
-* Delete account and remove data.
+* Ability to delete the account.
+* Ability to export stats.
+* Ability to clean up groups (remove invalid e-mail addresses).
+* Search functionality for each resource.
 
 ## UX
 
@@ -24,6 +27,8 @@ The MVP version of the product will contain all of the fundamentals needed for a
 
   The path to sending that first campaign should be clear to the user.
 * Work on responsive design (especially pages that include analytics and reports).
+* Work on wireframes, animations, and overall UX for every screen and workflow.
+* UI toolkit design.
 
 ## Installation
 

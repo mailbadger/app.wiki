@@ -6,14 +6,14 @@ The MVP version of the product will contain all of the fundamentals needed for a
 
 ## Basics
 
-* The core feature of mailbadger is sending a campaign, which basically translates to sending a large batch of e-mails to subscribers **at once**. This means that this part of the application is the most important, so for the MVP it must be thoroughly tested and proven to handle a large volume of messages.
-* Add service limits on a per user basis depending on the tier.
-* Per campaign analytics and global analytics.
-* Ability to schedule campaigns.
+* ✅ The core feature of mailbadger is sending a campaign, which basically translates to sending a large batch of e-mails to subscribers **at once**. This means that this part of the application is the most important, so for the MVP it must be thoroughly tested and proven to handle a large volume of messages.
+* ✅ Add service limits on a per user basis depending on the tier.
+* 🏃‍♂️ Per campaign analytics and global analytics.
+* ✅ Ability to schedule campaigns.
 * Ability to delete the account.
 * Ability to export stats.
 * Ability to clean up groups (remove invalid e-mail addresses).
-* Search functionality for each resource.
+* ✅ Search functionality for each resource.
 
 ## UX
 
@@ -27,8 +27,8 @@ The MVP version of the product will contain all of the fundamentals needed for a
 
   The path to sending that first campaign should be clear to the user.
 * Work on responsive design (especially pages that include analytics and reports).
-* Work on wireframes, animations, and overall UX for every screen and workflow.
-* UI toolkit design.
+* 🏃‍♂️ Work on wireframes, animations, and overall UX for every screen and workflow.
+* 🏃‍♂️ UI toolkit design.
 
 ## Installation
 
@@ -65,7 +65,7 @@ The **Paid** and **Premium** tiers will be a _pay as you go_ type, based on the 
 
 ## Website & identity
 
-* Logo, colors & tagline.
+* ✅ Logo, colors & tagline.
 * Setup site repository.
 * Host site on netlify.
 * Show pricing options.

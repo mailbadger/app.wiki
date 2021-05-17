@@ -7,13 +7,16 @@ The MVP version of the product will contain all of the fundamentals needed for a
 ## Basics
 
 * ✅ The core feature of mailbadger is sending a campaign, which basically translates to sending a large batch of e-mails to subscribers **at once**. This means that this part of the application is the most important, so for the MVP it must be thoroughly tested and proven to handle a large volume of messages.
-* ✅ Add service limits on a per user basis depending on the tier.
-* 🏃‍♂️ Per campaign analytics and global analytics.
-* ✅ Ability to schedule campaigns.
-* Ability to delete the account.
-* Ability to export stats.
-* Ability to clean up groups (remove invalid e-mail addresses).
+* ✅ Ability to unsubscribe from list.
+* ✅ Templated emails, ability to customize templates with fields e.g. `{{name}}`.
+* ✅ Monitor email sending using Amazon SES event publishing  - track opens, clicked links, sends, deliveries and failures.
+* ✅ Service limits (boundaries) on a per user basis depending on the tier.
 * ✅ Search functionality for each resource.
+* 🏃‍♂️ Per campaign analytics and global analytics based on events.
+* ✅ Schedule campaigns.
+* 🏃‍♂️ Ability to delete the account and all associated data.
+* ⛅ API keys management.
+* ✅ Role-based access control (RBAC).
 
 ## UX
 
@@ -28,7 +31,6 @@ The MVP version of the product will contain all of the fundamentals needed for a
   The path to sending that first campaign should be clear to the user.
 * Work on responsive design (especially pages that include analytics and reports).
 * 🏃‍♂️ Work on wireframes, animations, and overall UX for every screen and workflow.
-* 🏃‍♂️ UI toolkit design.
 
 ## Installation
 
@@ -61,7 +63,7 @@ The **Paid** and **Premium** tiers will be a _pay as you go_ type, based on the 
 
 * Setup docs repository.
 * Host documentation on netlify.
-* API reference.
+* API reference using openapi v3.
 
 ## Website & identity
 
